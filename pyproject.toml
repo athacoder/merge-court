@@ -1,0 +1,25 @@
+[project]
+name = "merge-court"
+version = "0.1.0"
+description = "Decides whether two agents' branches of one lakehouse can be merged"
+requires-python = ">=3.11"
+dependencies = ["duckdb>=2.0", "fsspec", "pyarrow", "pyiceberg[sql-sqlite]>=0.12", "typer>=0.15"]
+
+[project.optional-dependencies]
+dev = ["pytest", "pytest-xdist", "ruff"]
+
+[project.scripts]
+merge-court = "mergecourt.cli:app"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/mergecourt"]
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM"]

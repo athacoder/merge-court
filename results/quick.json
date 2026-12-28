@@ -1,0 +1,1397 @@
+[
+ {
+  "jobs": [
+   "go off duty",
+   "go off duty"
+  ],
+  "n": 6,
+  "count": {
+   "collide by_table refused": 5,
+   "collide by_cell wrong": 5,
+   "collide by_answers refused": 5,
+   "fine by_table refused": 1,
+   "fine by_cell right": 1,
+   "fine by_answers refused": 1
+  },
+  "how": {
+   "collide an answer changed": 5,
+   "fine an answer changed": 1
+  },
+  "example": {
+   "first": "Take Ben off duty, but only if someone else stays on duty.",
+   "second": "Take Asha off duty, but only if someone else stays on duty.",
+   "changed": [
+    {
+     "sql": "SELECT count(*) FROM staff WHERE on_duty = 1",
+     "then": [
+      [
+       2
+      ]
+     ],
+     "now": [
+      [
+       1
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "jobs": [
+   "go off duty",
+   "refund"
+  ],
+  "n": 6,
+  "count": {
+   "fine by_table right": 6,
+   "fine by_cell right": 6,
+   "fine by_answers right": 6
+  },
+  "how": {
+   "fine after": 6
+  },
+  "example": null
+ },
+ {
+  "jobs": [
+   "go off duty",
+   "restock"
+  ],
+  "n": 6,
+  "count": {
+   "fine by_table right": 6,
+   "fine by_cell right": 6,
+   "fine by_answers right": 6
+  },
+  "how": {
+   "fine after": 6
+  },
+  "example": null
+ },
+ {
+  "jobs": [
+   "go off duty",
+   "raise prices"
+  ],
+  "n": 6,
+  "count": {
+   "fine by_table right": 6,
+   "fine by_cell right": 6,
+   "fine by_answers right": 6
+  },
+  "how": {
+   "fine after": 6
+  },
+  "example": null
+ },
+ {
+  "jobs": [
+   "go off duty",
+   "discount"
+  ],
+  "n": 6,
+  "count": {
+   "fine by_table right": 6,
+   "fine by_cell right": 6,
+   "fine by_answers right": 6
+  },
+  "how": {
+   "fine after": 6
+  },
+  "example": null
+ },
+ {
+  "jobs": [
+   "go off duty",
+   "place order"
+  ],
+  "n": 6,
+  "count": {
+   "fine by_table right": 6,
+   "fine by_cell right": 6,
+   "fine by_answers right": 6
+  },
+  "how": {
+   "fine after": 6
+  },
+  "example": null
+ },
+ {
+  "jobs": [
+   "go off duty",
+   "cancel order"
+  ],
+  "n": 6,
+  "count": {
+   "fine by_table right": 6,
+   "fine by_cell right": 6,
+   "fine by_answers right": 6
+  },
+  "how": {
+   "fine after": 6
+  },
+  "example": null
+ },
+ {
+  "jobs": [
+   "go off duty",
+   "retire product"
+  ],
+  "n": 6,
+  "count": {
+   "fine by_table right": 6,
+   "fine by_cell right": 6,
+   "fine by_answers right": 6
+  },
+  "how": {
+   "fine after": 6
+  },
+  "example": null
+ },
+ {
+  "jobs": [
+   "go off duty",
+   "daily total"
+  ],
+  "n": 6,
+  "count": {
+   "fine by_table right": 6,
+   "fine by_cell right": 6,
+   "fine by_answers right": 6
+  },
+  "how": {
+   "fine after": 6
+  },
+  "example": null
+ },
+ {
+  "jobs": [
+   "go off duty",
+   "promote"
+  ],
+  "n": 6,
+  "count": {
+   "fine by_table right": 6,
+   "fine by_cell right": 6,
+   "fine by_answers right": 6
+  },
+  "how": {
+   "fine after": 6
+  },
+  "example": null
+ },
+ {
+  "jobs": [
+   "go off duty",
+   "add credit"
+  ],
+  "n": 6,
+  "count": {
+   "fine by_table right": 6,
+   "fine by_cell right": 6,
+   "fine by_answers right": 6
+  },
+  "how": {
+   "fine after": 6
+  },
+  "example": null
+ },
+ {
+  "jobs": [
+   "go off duty",
+   "fix email"
+  ],
+  "n": 6,
+  "count": {
+   "fine by_table right": 6,
+   "fine by_cell right": 6,
+   "fine by_answers right": 6
+  },
+  "how": {
+   "fine after": 6
+  },
+  "example": null
+ },
+ {
+  "jobs": [
+   "refund",
+   "refund"
+  ],
+  "n": 6,
+  "count": {
+   "fine by_table right": 4,
+   "fine by_cell right": 5,
+   "fine by_answers right": 4,
+   "fine by_table refused": 1,
+   "fine by_answers refused": 1,
+   "collide by_table refused": 1,
+   "collide by_cell refused": 1,
+   "collide by_answers refused": 1
+  },
+  "how": {
+   "fine after": 3,
+   "fine an answer changed": 1,
+   "fine before": 1,
+   "collide an answer changed": 1
+  },
+  "example": null
+ },
+ {
+  "jobs": [
+   "refund",
+   "restock"
+  ],
+  "n": 6,
+  "count": {
+   "fine by_table right": 6,
+   "fine by_cell right": 6,
+   "fine by_answers right": 6
+  },
+  "how": {
+   "fine after": 6
+  },
+  "example": null
+ },
+ {
+  "jobs": [
+   "refund",
+   "raise prices"
+  ],
+  "n": 6,
+  "count": {
+   "fine by_table right": 6,
+   "fine by_cell right": 6,
+   "fine by_answers right": 6
+  },
+  "how": {
+   "fine after": 6
+  },
+  "example": null
+ },
+ {
+  "jobs": [
+   "refund",
+   "discount"
+  ],
+  "n": 6,
+  "count": {
+   "fine by_table right": 6,
+   "fine by_cell right": 6,
+   "fine by_answers right": 6
+  },
+  "how": {
+   "fine after": 6
+  },
+  "example": null
+ },
+ {
+  "jobs": [
+   "refund",
+   "place order"
+  ],
+  "n": 6,
+  "count": {
+   "fine by_table right": 6,
+   "fine by_cell right": 6,
+   "fine by_answers right": 6
+  },
+  "how": {
+   "fine after": 6
+  },
+  "example": null
+ },
+ {
+  "jobs": [
+   "refund",
+   "cancel order"
+  ],
+  "n": 6,
+  "count": {
+   "fine by_table right": 6,
+   "fine by_cell right": 6,
+   "fine by_answers right": 6
+  },
+  "how": {
+   "fine after": 6
+  },
+  "example": null
+ },
+ {
+  "jobs": [
+   "refund",
+   "retire product"
+  ],
+  "n": 6,
+  "count": {
+   "fine by_table right": 6,
+   "fine by_cell right": 6,
+   "fine by_answers right": 6
+  },
+  "how": {
+   "fine after": 6
+  },
+  "example": null
+ },
+ {
+  "jobs": [
+   "refund",
+   "daily total"
+  ],
+  "n": 6,
+  "count": {
+   "fine by_table right": 6,
+   "fine by_cell right": 6,
+   "fine by_answers right": 6
+  },
+  "how": {
+   "fine after": 6
+  },
+  "example": null
+ },
+ {
+  "jobs": [
+   "refund",
+   "promote"
+  ],
+  "n": 6,
+  "count": {
+   "fine by_table right": 6,
+   "fine by_cell right": 6,
+   "fine by_answers right": 6
+  },
+  "how": {
+   "fine after": 6
+  },
+  "example": null
+ },
+ {
+  "jobs": [
+   "refund",
+   "add credit"
+  ],
+  "n": 6,
+  "count": {
+   "fine by_table right": 6,
+   "fine by_cell right": 6,
+   "fine by_answers right": 6
+  },
+  "how": {
+   "fine after": 6
+  },
+  "example": null
+ },
+ {
+  "jobs": [
+   "refund",
+   "fix email"
+  ],
+  "n": 6,
+  "count": {
+   "fine by_table right": 6,
+   "fine by_cell right": 6,
+   "fine by_answers right": 6
+  },
+  "how": {
+   "fine after": 6
+  },
+  "example": null
+ },
+ {
+  "jobs": [
+   "restock",
+   "restock"
+  ],
+  "n": 6,
+  "count": {
+   "fine by_table right": 4,
+   "fine by_cell right": 6,
+   "fine by_answers right": 4,
+   "fine by_table refused": 2,
+   "fine by_answers refused": 2
+  },
+  "how": {
+   "fine after": 3,
+   "fine an answer changed": 2,
+   "fine before": 1
+  },
+  "example": null
+ },
+ {
+  "jobs": [
+   "restock",
+   "raise prices"
+  ],
+  "n": 6,
+  "count": {
+   "fine by_table right": 5,
+   "fine by_cell right": 6,
+   "fine by_answers right": 6,
+   "fine by_table refused": 1
+  },
+  "how": {
+   "fine after": 6
+  },
+  "example": null
+ },
+ {
+  "jobs": [
+   "restock",
+   "discount"
+  ],
+  "n": 6,
+  "count": {
+   "fine by_table refused": 3,
+   "fine by_cell right": 6,
+   "fine by_answers right": 6,
+   "fine by_table right": 3
+  },
+  "how": {
+   "fine before": 3,
+   "fine after": 3
+  },
+  "example": null
+ },
+ {
+  "jobs": [
+   "restock",
+   "place order"
+  ],
+  "n": 6,
+  "count": {
+   "fine by_table right": 2,
+   "fine by_cell right": 6,
+   "fine by_answers right": 6,
+   "fine by_table refused": 4
+  },
+  "how": {
+   "fine after": 5,
+   "fine before": 1
+  },
+  "example": null
+ },
+ {
+  "jobs": [
+   "restock",
+   "cancel order"
+  ],
+  "n": 6,
+  "count": {
+   "fine by_table right": 5,
+   "fine by_cell right": 5,
+   "fine by_answers right": 5,
+   "collide by_table refused": 1,
+   "collide by_cell refused": 1,
+   "collide by_answers right": 1
+  },
+  "how": {
+   "fine after": 5,
+   "collide before": 1
+  },
+  "example": null
+ },
+ {
+  "jobs": [
+   "restock",
+   "retire product"
+  ],
+  "n": 6,
+  "count": {
+   "fine by_table right": 6,
+   "fine by_cell right": 6,
+   "fine by_answers right": 6
+  },
+  "how": {
+   "fine after": 6
+  },
+  "example": null
+ },
+ {
+  "jobs": [
+   "restock",
+   "daily total"
+  ],
+  "n": 6,
+  "count": {
+   "fine by_table right": 6,
+   "fine by_cell right": 6,
+   "fine by_answers right": 6
+  },
+  "how": {
+   "fine after": 6
+  },
+  "example": null
+ },
+ {
+  "jobs": [
+   "restock",
+   "promote"
+  ],
+  "n": 6,
+  "count": {
+   "fine by_table right": 6,
+   "fine by_cell right": 6,
+   "fine by_answers right": 6
+  },
+  "how": {
+   "fine after": 6
+  },
+  "example": null
+ },
+ {
+  "jobs": [
+   "restock",
+   "add credit"
+  ],
+  "n": 6,
+  "count": {
+   "fine by_table right": 6,
+   "fine by_cell right": 6,
+   "fine by_answers right": 6
+  },
+  "how": {
+   "fine after": 6
+  },
+  "example": null
+ },
+ {
+  "jobs": [
+   "restock",
+   "fix email"
+  ],
+  "n": 6,
+  "count": {
+   "fine by_table right": 6,
+   "fine by_cell right": 6,
+   "fine by_answers right": 6
+  },
+  "how": {
+   "fine after": 6
+  },
+  "example": null
+ },
+ {
+  "jobs": [
+   "raise prices",
+   "raise prices"
+  ],
+  "n": 6,
+  "count": {
+   "fine by_table refused": 4,
+   "fine by_cell right": 4,
+   "fine by_answers right": 4,
+   "collide by_table refused": 2,
+   "collide by_cell wrong": 2,
+   "collide by_answers right": 2
+  },
+  "how": {
+   "fine after": 4,
+   "collide after": 2
+  },
+  "example": null
+ },
+ {
+  "jobs": [
+   "raise prices",
+   "discount"
+  ],
+  "n": 6,
+  "count": {
+   "fine by_table right": 1,
+   "fine by_cell right": 3,
+   "fine by_answers right": 3,
+   "collide by_table refused": 3,
+   "collide by_cell refused": 3,
+   "collide by_answers right": 3,
+   "fine by_table refused": 2
+  },
+  "how": {
+   "fine after": 3,
+   "collide after": 1,
+   "collide before": 2
+  },
+  "example": null
+ },
+ {
+  "jobs": [
+   "raise prices",
+   "place order"
+  ],
+  "n": 6,
+  "count": {
+   "fine by_table refused": 6,
+   "fine by_cell right": 6,
+   "fine by_answers right": 6
+  },
+  "how": {
+   "fine after": 5,
+   "fine before": 1
+  },
+  "example": null
+ },
+ {
+  "jobs": [
+   "raise prices",
+   "cancel order"
+  ],
+  "n": 6,
+  "count": {
+   "fine by_table refused": 5,
+   "fine by_cell right": 6,
+   "fine by_answers right": 6,
+   "fine by_table right": 1
+  },
+  "how": {
+   "fine after": 6
+  },
+  "example": null
+ },
+ {
+  "jobs": [
+   "raise prices",
+   "retire product"
+  ],
+  "n": 6,
+  "count": {
+   "fine by_table right": 6,
+   "fine by_cell right": 6,
+   "fine by_answers right": 6
+  },
+  "how": {
+   "fine after": 6
+  },
+  "example": null
+ },
+ {
+  "jobs": [
+   "raise prices",
+   "daily total"
+  ],
+  "n": 6,
+  "count": {
+   "fine by_table right": 6,
+   "fine by_cell right": 6,
+   "fine by_answers right": 6
+  },
+  "how": {
+   "fine after": 6
+  },
+  "example": null
+ },
+ {
+  "jobs": [
+   "raise prices",
+   "promote"
+  ],
+  "n": 6,
+  "count": {
+   "fine by_table right": 6,
+   "fine by_cell right": 6,
+   "fine by_answers right": 6
+  },
+  "how": {
+   "fine after": 6
+  },
+  "example": null
+ },
+ {
+  "jobs": [
+   "raise prices",
+   "add credit"
+  ],
+  "n": 6,
+  "count": {
+   "fine by_table right": 6,
+   "fine by_cell right": 6,
+   "fine by_answers right": 6
+  },
+  "how": {
+   "fine after": 6
+  },
+  "example": null
+ },
+ {
+  "jobs": [
+   "raise prices",
+   "fix email"
+  ],
+  "n": 6,
+  "count": {
+   "fine by_table right": 6,
+   "fine by_cell right": 6,
+   "fine by_answers right": 6
+  },
+  "how": {
+   "fine after": 6
+  },
+  "example": null
+ },
+ {
+  "jobs": [
+   "discount",
+   "discount"
+  ],
+  "n": 6,
+  "count": {
+   "fine by_table right": 1,
+   "fine by_cell right": 1,
+   "fine by_answers right": 1,
+   "collide by_table refused": 5,
+   "collide by_cell wrong": 5,
+   "collide by_answers refused": 5
+  },
+  "how": {
+   "fine after": 1,
+   "collide an answer changed": 5
+  },
+  "example": {
+   "first": "Cut the price of every product with more than 5 in stock by 20 percent, rounded down.",
+   "second": "Cut the price of every product with more than 7 in stock by 20 percent, rounded down.",
+   "changed": [
+    {
+     "sql": "SELECT id, price FROM products WHERE stock > 7",
+     "then": [
+      [
+       2,
+       2700
+      ]
+     ],
+     "now": [
+      [
+       2,
+       2160
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "jobs": [
+   "discount",
+   "place order"
+  ],
+  "n": 6,
+  "count": {
+   "fine by_table refused": 4,
+   "fine by_cell right": 5,
+   "fine by_answers right": 5,
+   "collide by_table refused": 1,
+   "collide by_cell wrong": 1,
+   "collide by_answers refused": 1,
+   "fine by_table right": 1
+  },
+  "how": {
+   "fine before": 2,
+   "fine after": 3,
+   "collide an answer changed": 1
+  },
+  "example": {
+   "first": "Cut the price of every product with more than 9 in stock by 20 percent, rounded down.",
+   "second": "If product 3 is active and has at least 3 in stock, take 3 off its stock and add an order with the next free id, customer 1, product 3, qty 3, status 'open', day 4 and an amount of 3 times the price.",
+   "changed": [
+    {
+     "sql": "SELECT active, stock, price FROM products WHERE id = 3",
+     "then": [
+      [
+       1,
+       10,
+       7800
+      ]
+     ],
+     "now": [
+      [
+       1,
+       10,
+       6240
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "jobs": [
+   "discount",
+   "cancel order"
+  ],
+  "n": 6,
+  "count": {
+   "fine by_table right": 3,
+   "fine by_cell right": 6,
+   "fine by_answers right": 6,
+   "fine by_table refused": 3
+  },
+  "how": {
+   "fine after": 6
+  },
+  "example": null
+ },
+ {
+  "jobs": [
+   "discount",
+   "retire product"
+  ],
+  "n": 6,
+  "count": {
+   "fine by_table right": 5,
+   "fine by_cell right": 6,
+   "fine by_answers right": 6,
+   "fine by_table refused": 1
+  },
+  "how": {
+   "fine after": 6
+  },
+  "example": null
+ },
+ {
+  "jobs": [
+   "discount",
+   "daily total"
+  ],
+  "n": 6,
+  "count": {
+   "fine by_table right": 6,
+   "fine by_cell right": 6,
+   "fine by_answers right": 6
+  },
+  "how": {
+   "fine after": 6
+  },
+  "example": null
+ },
+ {
+  "jobs": [
+   "discount",
+   "promote"
+  ],
+  "n": 6,
+  "count": {
+   "fine by_table right": 6,
+   "fine by_cell right": 6,
+   "fine by_answers right": 6
+  },
+  "how": {
+   "fine after": 6
+  },
+  "example": null
+ },
+ {
+  "jobs": [
+   "discount",
+   "add credit"
+  ],
+  "n": 6,
+  "count": {
+   "fine by_table right": 6,
+   "fine by_cell right": 6,
+   "fine by_answers right": 6
+  },
+  "how": {
+   "fine after": 6
+  },
+  "example": null
+ },
+ {
+  "jobs": [
+   "discount",
+   "fix email"
+  ],
+  "n": 6,
+  "count": {
+   "fine by_table right": 6,
+   "fine by_cell right": 6,
+   "fine by_answers right": 6
+  },
+  "how": {
+   "fine after": 6
+  },
+  "example": null
+ },
+ {
+  "jobs": [
+   "place order",
+   "place order"
+  ],
+  "n": 6,
+  "count": {
+   "collide by_table refused": 6,
+   "collide by_cell refused": 6,
+   "collide by_answers right": 4,
+   "collide by_answers refused": 2
+  },
+  "how": {
+   "collide after": 4,
+   "collide an answer changed": 2
+  },
+  "example": null
+ },
+ {
+  "jobs": [
+   "place order",
+   "cancel order"
+  ],
+  "n": 6,
+  "count": {
+   "fine by_table right": 3,
+   "fine by_cell right": 6,
+   "fine by_answers right": 6,
+   "fine by_table refused": 3
+  },
+  "how": {
+   "fine after": 6
+  },
+  "example": null
+ },
+ {
+  "jobs": [
+   "place order",
+   "retire product"
+  ],
+  "n": 6,
+  "count": {
+   "fine by_table right": 6,
+   "fine by_cell right": 6,
+   "fine by_answers right": 6
+  },
+  "how": {
+   "fine after": 5,
+   "fine before": 1
+  },
+  "example": null
+ },
+ {
+  "jobs": [
+   "place order",
+   "daily total"
+  ],
+  "n": 6,
+  "count": {
+   "fine by_table right": 6,
+   "fine by_cell right": 6,
+   "fine by_answers right": 6
+  },
+  "how": {
+   "fine after": 5,
+   "fine before": 1
+  },
+  "example": null
+ },
+ {
+  "jobs": [
+   "place order",
+   "promote"
+  ],
+  "n": 6,
+  "count": {
+   "fine by_table right": 6,
+   "fine by_cell right": 6,
+   "fine by_answers right": 6
+  },
+  "how": {
+   "fine after": 5,
+   "fine before": 1
+  },
+  "example": null
+ },
+ {
+  "jobs": [
+   "place order",
+   "add credit"
+  ],
+  "n": 6,
+  "count": {
+   "fine by_table right": 6,
+   "fine by_cell right": 6,
+   "fine by_answers right": 6
+  },
+  "how": {
+   "fine after": 6
+  },
+  "example": null
+ },
+ {
+  "jobs": [
+   "place order",
+   "fix email"
+  ],
+  "n": 6,
+  "count": {
+   "fine by_table right": 6,
+   "fine by_cell right": 6,
+   "fine by_answers right": 6
+  },
+  "how": {
+   "fine after": 6
+  },
+  "example": null
+ },
+ {
+  "jobs": [
+   "cancel order",
+   "cancel order"
+  ],
+  "n": 6,
+  "count": {
+   "fine by_table right": 5,
+   "fine by_cell right": 6,
+   "fine by_answers right": 6,
+   "fine by_table refused": 1
+  },
+  "how": {
+   "fine after": 6
+  },
+  "example": null
+ },
+ {
+  "jobs": [
+   "cancel order",
+   "retire product"
+  ],
+  "n": 6,
+  "count": {
+   "fine by_table refused": 1,
+   "fine by_cell right": 6,
+   "fine by_answers right": 6,
+   "fine by_table right": 5
+  },
+  "how": {
+   "fine after": 6
+  },
+  "example": null
+ },
+ {
+  "jobs": [
+   "cancel order",
+   "daily total"
+  ],
+  "n": 6,
+  "count": {
+   "fine by_table right": 6,
+   "fine by_cell right": 6,
+   "fine by_answers right": 6
+  },
+  "how": {
+   "fine after": 6
+  },
+  "example": null
+ },
+ {
+  "jobs": [
+   "cancel order",
+   "promote"
+  ],
+  "n": 6,
+  "count": {
+   "fine by_table right": 6,
+   "fine by_cell right": 6,
+   "fine by_answers right": 6
+  },
+  "how": {
+   "fine after": 6
+  },
+  "example": null
+ },
+ {
+  "jobs": [
+   "cancel order",
+   "add credit"
+  ],
+  "n": 6,
+  "count": {
+   "fine by_table right": 6,
+   "fine by_cell right": 6,
+   "fine by_answers right": 6
+  },
+  "how": {
+   "fine after": 6
+  },
+  "example": null
+ },
+ {
+  "jobs": [
+   "cancel order",
+   "fix email"
+  ],
+  "n": 6,
+  "count": {
+   "fine by_table right": 6,
+   "fine by_cell right": 6,
+   "fine by_answers right": 6
+  },
+  "how": {
+   "fine after": 6
+  },
+  "example": null
+ },
+ {
+  "jobs": [
+   "retire product",
+   "retire product"
+  ],
+  "n": 6,
+  "count": {
+   "fine by_table right": 6,
+   "fine by_cell right": 6,
+   "fine by_answers right": 6
+  },
+  "how": {
+   "fine after": 6
+  },
+  "example": null
+ },
+ {
+  "jobs": [
+   "retire product",
+   "daily total"
+  ],
+  "n": 6,
+  "count": {
+   "fine by_table right": 6,
+   "fine by_cell right": 6,
+   "fine by_answers right": 6
+  },
+  "how": {
+   "fine after": 6
+  },
+  "example": null
+ },
+ {
+  "jobs": [
+   "retire product",
+   "promote"
+  ],
+  "n": 6,
+  "count": {
+   "fine by_table right": 6,
+   "fine by_cell right": 6,
+   "fine by_answers right": 6
+  },
+  "how": {
+   "fine after": 6
+  },
+  "example": null
+ },
+ {
+  "jobs": [
+   "retire product",
+   "add credit"
+  ],
+  "n": 6,
+  "count": {
+   "fine by_table right": 6,
+   "fine by_cell right": 6,
+   "fine by_answers right": 6
+  },
+  "how": {
+   "fine after": 6
+  },
+  "example": null
+ },
+ {
+  "jobs": [
+   "retire product",
+   "fix email"
+  ],
+  "n": 6,
+  "count": {
+   "fine by_table right": 6,
+   "fine by_cell right": 6,
+   "fine by_answers right": 6
+  },
+  "how": {
+   "fine after": 6
+  },
+  "example": null
+ },
+ {
+  "jobs": [
+   "daily total",
+   "daily total"
+  ],
+  "n": 6,
+  "count": {
+   "fine by_table right": 6,
+   "fine by_cell right": 6,
+   "fine by_answers right": 6
+  },
+  "how": {
+   "fine after": 6
+  },
+  "example": null
+ },
+ {
+  "jobs": [
+   "daily total",
+   "promote"
+  ],
+  "n": 6,
+  "count": {
+   "fine by_table right": 6,
+   "fine by_cell right": 6,
+   "fine by_answers right": 6
+  },
+  "how": {
+   "fine after": 6
+  },
+  "example": null
+ },
+ {
+  "jobs": [
+   "daily total",
+   "add credit"
+  ],
+  "n": 6,
+  "count": {
+   "fine by_table right": 6,
+   "fine by_cell right": 6,
+   "fine by_answers right": 6
+  },
+  "how": {
+   "fine after": 6
+  },
+  "example": null
+ },
+ {
+  "jobs": [
+   "daily total",
+   "fix email"
+  ],
+  "n": 6,
+  "count": {
+   "fine by_table right": 6,
+   "fine by_cell right": 6,
+   "fine by_answers right": 6
+  },
+  "how": {
+   "fine after": 6
+  },
+  "example": null
+ },
+ {
+  "jobs": [
+   "promote",
+   "promote"
+  ],
+  "n": 6,
+  "count": {
+   "fine by_table right": 4,
+   "fine by_cell right": 6,
+   "fine by_answers right": 6,
+   "fine by_table refused": 2
+  },
+  "how": {
+   "fine after": 6
+  },
+  "example": null
+ },
+ {
+  "jobs": [
+   "promote",
+   "add credit"
+  ],
+  "n": 6,
+  "count": {
+   "fine by_table refused": 3,
+   "fine by_cell right": 6,
+   "fine by_answers right": 6,
+   "fine by_table right": 3
+  },
+  "how": {
+   "fine after": 6
+  },
+  "example": null
+ },
+ {
+  "jobs": [
+   "promote",
+   "fix email"
+  ],
+  "n": 6,
+  "count": {
+   "fine by_table right": 4,
+   "fine by_cell right": 6,
+   "fine by_answers right": 6,
+   "fine by_table refused": 2
+  },
+  "how": {
+   "fine after": 6
+  },
+  "example": null
+ },
+ {
+  "jobs": [
+   "add credit",
+   "add credit"
+  ],
+  "n": 6,
+  "count": {
+   "collide by_table refused": 5,
+   "collide by_cell wrong": 1,
+   "collide by_answers refused": 5,
+   "collide by_cell refused": 4,
+   "fine by_table refused": 1,
+   "fine by_cell right": 1,
+   "fine by_answers right": 1
+  },
+  "how": {
+   "collide an answer changed": 5,
+   "fine after": 1
+  },
+  "example": {
+   "first": "Add 500 to the credit of customer 2.",
+   "second": "Add 500 to the credit of customer 2.",
+   "changed": [
+    {
+     "sql": "SELECT credit FROM customers WHERE id = 2",
+     "then": [
+      [
+       0
+      ]
+     ],
+     "now": [
+      [
+       500
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "jobs": [
+   "add credit",
+   "fix email"
+  ],
+  "n": 6,
+  "count": {
+   "fine by_table refused": 6,
+   "fine by_cell right": 6,
+   "fine by_answers right": 6
+  },
+  "how": {
+   "fine after": 6
+  },
+  "example": null
+ },
+ {
+  "jobs": [
+   "fix email",
+   "fix email"
+  ],
+  "n": 6,
+  "count": {
+   "fine by_table refused": 5,
+   "fine by_cell right": 5,
+   "fine by_answers right": 5,
+   "collide by_table refused": 1,
+   "collide by_cell refused": 1,
+   "collide by_answers right": 1
+  },
+  "how": {
+   "fine after": 5,
+   "collide after": 1
+  },
+  "example": null
+ }
+]
